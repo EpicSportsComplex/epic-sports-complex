@@ -134,3 +134,5 @@ footer{background:#17191b;border-top:1px solid #383a3b}.footer-logo{color:#f4772
 :focus-visible{outline:3px solid #f5f1e8;outline-offset:4px}
 @media(max-width:1040px){#navbar{padding:9px 17px}.hamburger{display:flex}.nav-links{display:none}.nav-logo-img{height:50px}.hamburger{min-width:44px;min-height:44px}main#main{padding-top:69px}}
 @media(max-width:768px){#navbar{padding:8px 14px}.nav-logo-img{height:46px}main#main{padding-top:63px}.pv-status{padding:8px 13px;font-size:.71rem}}
+
+.pv-community-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}.pv-community-photo figcaption{color:#e7e3db;background:#222425;padding:10px 12px;font-size:.78rem;line-height:1.4}
